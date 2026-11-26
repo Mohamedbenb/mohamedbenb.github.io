@@ -20,3 +20,8 @@ h1{font-size:clamp(46px,6.8vw,88px);max-width:14em}h2{font-size:clamp(33px,4.3vw
 @media(max-width:720px){.case,.work,.grid{grid-template-columns:1fr}.grid{gap:20px}.work{margin-top:46px}.nav{gap:14px}header{flex-wrap:wrap;gap:12px}.hero{padding-block:44px}.links{gap:18px}.brand{font-size:15px}.case{gap:18px}footer{flex-wrap:wrap}}
 
 .work-gallery{min-width:0}.desktop-shot{padding:clamp(14px,2vw,26px)}.desktop-shot img{width:100%;border-radius:5px}.work-gallery details{margin-top:12px}.work-gallery summary{cursor:pointer;color:var(--accent);padding:8px 0}.work-gallery details .shot{margin-top:8px}
+
+.validation{margin:22px 0 54px;padding:clamp(24px,5vw,56px);background:#e4eeea;border-radius:8px;display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+.validation p+p{margin-top:12px}
+.infrastructure{padding-block:8px 24px}
+@media(max-width:720px){.validation{grid-template-columns:1fr;gap:18px;margin-bottom:36px}}
